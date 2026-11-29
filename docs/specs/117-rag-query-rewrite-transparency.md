@@ -1,7 +1,7 @@
 ---
 id: SPEC-117
 title: RAG 질의 시 대화 맥락 재작성 검색어(rewrittenQuery) 투명성 제공 및 세션 영속화 연동
-status: ready
+status: done
 targets: [python-server, front]
 stages: [backend, frontend, qa]
 priority: normal
